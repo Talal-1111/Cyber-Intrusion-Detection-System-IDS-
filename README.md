@@ -8,7 +8,7 @@ Cyber Intrusion Detection System (IDS)
 - *المصدر*: GitHub (نسخة احتياطية)
 - *الرابط*: https://github.com/defcom17/NSL_KDD
 - *الحجم*: 125,973 اتصال تدريب + 22,544 اتصال اختبار
-
+-test
 ## 🚀 التشغيل
 ```bash
 python ids_project.py
