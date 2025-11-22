@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Cyber Intrusion Detection System</title>
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700&display=swap" rel="stylesheet">
+
+<style>
+    body {
+        background: #020204;
+        font-family: 'Orbitron', sans-serif;
+        color: #d0ffea;
+        text-align: center;
+        margin: 0;
+    }
+
+    h1 {
+        margin-top: 40px;
+        color: #19ff9d;
+        text-shadow: 0 0 20px #19ff9d;
+    }
+
+    #banner {
+        display: none;
+        font-size: 22px;
+        padding: 15px;
+        margin-top: 20px;
+        font-weight: bold;
+    }
+
+    .normal {
+        background: rgba(0,255,100,0.25);
+        border-bottom: 3px solid #00ff88;
+        color: #00ff88;
+    }
+
+    .attack {
+        background: rgba(255,50,80,0.20);
+        border-bottom: 3px solid #ff4d6d;
+        color: #ff4d6d;
+    }
+
+    .panel {
+        width: 70%;
+        margin: 30px auto;
+        padding: 25px;
+        border-radius: 12px;
+        background: rgba(0,255,150,0.05);
+        box-shadow: 0 0 25px #19ff9d55;
+        border: 1px solid #19ff9d44;
+    }
+
+    textarea {
+        width: 95%;
+        height: 120px;
+        padding: 10px;
+        background: black;
+        color: #19ff9d;
+        border: 1px solid #19ff9d66;
+        border-radius: 10px;
+        font-family: monospace;
+    }
+
+    button {
+        padding: 12px 28px;
+        margin: 9px;
+        border: none;
+        border-radius: 10px;
+        cursor: pointer;
+        font-weight: bold;
+        font-size: 15px;
+    }
+
+    #btnNormal { background: #00ff88; }
+    #btnAttack { background: #ff4d6d; color: white; }
+    #btnUser   { background: #19cfff; }
+
+    #resultCard {
+        margin-top: 25px;
+        padding: 20px;
+        display: none;
+        border-radius: 12px;
+        border: 1px solid #19ff9d88;
+        box-shadow: 0 0 20px #19ff9d55;
+    }
+</style>
+</head>
+<body>
+
+<h1>INTRUSION DETECTION SYSTEM</h1>
+
+<div id="banner"></div>
+
+<div class="panel">
+    <button id="btnNormal">Test Normal Sample</button>
+    <button id="btnAttack">Test Attack Sample</button>
+    <button id="btnUser">User Test</button>
+
+    <br><br>
+
+    <textarea id="userInput" placeholder="Enter 41 comma-separated values..."></textarea>
+
+    <div id="resultCard"></div>
+</div>
+
+<script src="/static/app.js"></script>
+</body>
+</html>

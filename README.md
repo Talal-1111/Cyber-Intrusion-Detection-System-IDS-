@@ -12,3 +12,7 @@ Cyber Intrusion Detection System (IDS)
 ## 🚀 التشغيل
 ```bash
 python ids_project.py
+
+
+
+(TO run the backend api to test the model with real samples Type this command in terminal "python app.py" )
